@@ -1,0 +1,41 @@
+# Byte-compiled / optimised files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging and build artefacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test and type-checker caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Generated sample data and run output. Everything here is produced by
+# scripts/generate_sample_data.py, so none of it belongs in the repository.
+sample_data/*
+!sample_data/.gitkeep
+output/
+
+# Excel lock files, in case a report is opened while a run is in progress
+~$*.xlsx
+
+# Local configuration
+.env
